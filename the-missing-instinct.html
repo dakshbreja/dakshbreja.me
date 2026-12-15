@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Missing Instinct — Daksh</title>
+  <meta name="description" content="Experience, judgment, and the possibility of useful AI initiative.">
+  <meta name="author" content="Daksh">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Missing Instinct — Daksh">
+  <meta property="og:description" content="Experience, judgment, and the possibility of useful AI initiative.">
+  <meta property="og:url" content="https://dakshbreja.me/the-missing-instinct.html">
+  <link rel="canonical" href="https://dakshbreja.me/the-missing-instinct.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="name" href="index.html">Daksh</a>
+    <nav aria-label="Main navigation"><a href="index.html">Essays</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav>
+  </header>
+  <main id="main">
+    <article class="article">
+      <h1>The Missing Instinct</h1>
+      <p class="article-date"><time datetime="2026-10">October 2026</time> · Updated <time datetime="2026-12-11">December 11</time></p>
+      <p>Over the past few days of working with AI, I’ve kept thinking about how small the distance between an idea and something real has become. I can think of an app in the morning and have a working version by the afternoon. That still feels incredible to me. But the more I build, the more I notice another distance: the one between AI understanding what needs to happen and being able to carry it through.</p>
+      <p>It can come up with a good plan, execute part of it, run into something, and stop. Then I’m involved again. Sometimes it offers another idea, which makes me think of another possibility, and suddenly we’re planning a much bigger project than the one we were trying to finish. The suggestion might be useful. The timing might be terrible.</p>
+      <p>I end up managing both the work and the direction of my own attention.</p>
+      <p>I’ve been thinking about System 1 and System 2 thinking. The rough distinction is between what we do quickly and automatically and what we have to stop and think through. I kept coming back to muscle memory. When I was learning to drive, a maneuver could take up most of my attention. After enough practice, some movements needed far less conscious effort. That doesn’t make every drive easy. It means I have more attention available when something unfamiliar happens.</p>
+      <p>What interested me was that the distinction could apply within a problem. Take a calculus problem I haven’t seen before. I might recognize the operations in the first few terms almost immediately, then get to a term where I’m not sure which rule applies. I don’t have to do the whole problem on autopilot to benefit from practice. I just don’t need to think equally hard about every step.</p>
+      <p>That’s the distinction I wanted to try with AI. A model can come up with a plan quickly, then spend a surprising amount of time executing it: finding the right instructions, deciding which tool to use, and reconstructing steps it’s taken before. What if the workflow could reuse a step that had worked on similar inputs, check that the conditions still fit, and spend the slower reasoning on the part that actually changed?</p>
+      <p>I’d already set up files, instructions, and records so it could remember what happened before. But keeping a record of an experience felt different from knowing when to use it. I wanted the next run to get through the familiar parts more efficiently without skipping the checks that mattered. Reps could give the system something to learn from; they wouldn’t, by themselves, make a procedure safe to repeat.</p>
+      <p>So I started trying to build a small version of it.</p>
+      <p>In the experiments so far, a model works through a bounded task using available operations. After several successful examples and separate checks, the system can save the procedure and use it on new inputs. It still checks the result. It can also refuse reuse when the requirements or the conditions have changed.</p>
+      <p>We’ve tested this with generated records, a narrow Python repair task, and some bounded browser workflows. There’s also a small installed prototype where a procedure learned through one provider can be used by another and survive an app restart.</p>
+      <p>That part is exciting. Something useful from an earlier attempt can remain available without asking the next model to figure out every step again.</p>
+      <p>But I need to be precise about what changed. The model’s underlying weights didn’t change. The procedure lives in the system around it. We supplied the operations, the task boundaries, and the checks. I’m borrowing System 1 and System 2 as a way to think about where to spend effort, not claiming the model has human muscle memory or that it taught itself a new skill.</p>
+      <p>And there’s another result I can’t conveniently leave out: a fixed routine was about as fast.</p>
+      <p>If I already know the steps and can write the automation, why put a learning process around it?</p>
+      <p>I don’t think that makes the experiment pointless. It does make the question more specific. The saved procedure avoids repeated planning, but ordinary automation can do that too. The harder question is whether the system can help get from watching useful work happen to having something dependable enough to reuse—and whether that takes less effort than building and maintaining the routine myself.</p>
+      <p>We haven’t established that whole advantage yet.</p>
+      <p>I wanted experience to become judgment. So far, we have evidence for something narrower: retaining checked procedures and using them again under conditions we know how to test. That’s worth having. I just don’t want the name Instinct to do more work than the thing itself.</p>
+      <p>The comparison also makes me think differently about experimentation. Suppose the system finds a newer method that works brilliantly four times out of ten. The other six attempts matter. So do the time spent learning it, the checks, and whatever happens when it fails. A faster successful run doesn’t settle whether adopting the method was worthwhile.</p>
+      <p>And sometimes the boring routine should win. I have to leave room for that answer.</p>
+      <p>Meanwhile, trying to make this usable has brought me back to problems that sound much less ambitious. Can I switch providers without reconstructing the conversation? Does the system have the right sources? Can it distinguish what I’m asking now from something vaguely related in its history? If I interrupt it, can I understand where the work stopped?</p>
+      <p>These things take up a surprising amount of attention. I can talk about useful initiative all day, but if I have to explain the task again, that’s what I’m going to care about.</p>
+      <p>The current app has passed the baseline checks for a limited attended pilot. That gives us a place to try actual work. It doesn’t tell me yet whether studying, planning, or developing inside it is consistently useful. I still need to use it, judge the outcomes, and notice where I’m doing extra work to keep it going.</p>
+      <p>There’s something uncomfortable about my own side of this too.</p>
+      <p>I keep asking for a system that carries work through, while I keep finding another direction to explore. Some of those directions are worthwhile. But I can’t assume that every unfinished project is waiting on a better AI.</p>
+      <p>Sometimes the system suggests something interesting and I immediately follow it. Then I’m annoyed that the original thing isn’t finished. I participated in that.</p>
+      <p>So what would useful initiative look like there? Maybe it brings back a connection I hadn’t considered. Maybe it recognizes that we already have enough possibilities and helps finish the thing in front of us. I don’t want it deciding my priorities for me. I would like it to help me notice when I’ve changed them.</p>
+      <p>I’m still drawn to the relationship between Tony Stark and JARVIS: something useful being recognized while the person’s attention is already occupied. But AI won’t have complete access to my thoughts. If it believes I’ve entrusted it with something, I want to understand what it thinks that includes and be able to correct it.</p>
+      <p>I want room for surprises. A connection can look unrelated at first and become the most useful part of the work. Bigger changes or commitments still need me involved. I don’t know exactly where that line belongs, and a successful procedure experiment doesn’t answer it.</p>
+      <p>Neither does it answer the larger questions that originally drew me in. If experience can produce persistent patterns of behavior, could something like habits develop? Could those habits become unhelpful? What would it take to revise them?</p>
+      <p>That also makes me curious about consciousness, though I need to be careful with the jump. A saved procedure doesn’t establish subjective experience. Calling something an instinct doesn’t make it one. I’m interested in why certain behavior makes us start asking those questions at all.</p>
+      <p>I can still imagine this becoming useful far beyond the small tasks we’re testing. But I’m less satisfied now with simply describing how far it could go. I want to know which part works, what we had to build around it, and what happens when a simpler approach does just as well.</p>
+      <p>I started with frustration about having to keep an AI project moving. Trying to build an answer has made me look more closely at how I keep my own work moving too.</p>
+      <p>For now, I want to use this on something I actually care about and find out whether it helps me carry it through. If it doesn’t, I want to understand why before I add another feature.</p>
+    </article>
+    <div class="article-end">
+      <p><a href="index.html">All essays</a></p>
+      <p>Read next: <a href="beyond-the-screen.html">Beyond the Screen</a></p>
+    </div>
+  </main>
+  <footer>© 2026 Daksh</footer>
+</body>
+</html>

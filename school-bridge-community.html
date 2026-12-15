@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidekick — Daksh</title>
+  <meta name="description" content="A paused prototype for organizing schoolwork and carrying study progress between chats.">
+  <meta name="author" content="Daksh Breja">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sidekick — Daksh">
+  <meta property="og:description" content="A study handoff prototype and what I learned about relying on too many school portals.">
+  <link rel="canonical" href="https://dakshbreja.me/school-bridge-community.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="name" href="index.html">Daksh</a>
+    <nav aria-label="Main navigation"><a href="index.html">Essays</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
+  </header>
+  <main id="main" class="article">
+    <p class="project-status">Independent prototype · Paused</p>
+    <h1>Sidekick</h1>
+    <p class="intro">Sidekick was an experiment in making schoolwork easier to keep track of and study sessions easier to resume.</p>
+    <h2>What I built</h2>
+    <p>I started with a familiar problem: finding out what was due meant checking several different places. The prototype included separate student workspaces, manual course setup, course-text and calendar imports, and saved study handoffs. In limited tests I could save where I left off and pick it up in another supported chat. The system used Cloudflare Workers and SQLite Durable Objects, with account-scoped records and export and deletion controls.</p>
+    <h2>A glimpse of it during finals</h2>
+    <p>I spent a few weeks using Claude and ChatGPT to study for my final in <a href="https://bulletin.uga.edu/Course/Details/33104" data-umami-event="outbound-link-click" data-umami-event-platform="uga" data-umami-event-destination="https://bulletin.uga.edu/Course/Details/33104">Intro to Data Science for Business (BUSN 5000)</a>. In Claude, I worked through practice questions and mock exams, then saved what I’d missed and what I wanted to try again. In ChatGPT, I tried different explanations for things that still hadn’t clicked, like how to interpret a regression coefficient. I also used it to help me set up small LASSO simulations so I could see what happened as I turned up lambda: some coefficients shrank to zero, leaving fewer predictors in the model. Cross-validation gave me a way to compare those settings by how well they predicted data the model hadn’t seen. And because some grades hadn’t posted yet, I used ChatGPT to work out what I’d need on the final to get an A under different assumptions.</p>
+    <p>By the time the final came around, I’d saved more than twenty study checkpoints while getting ready for it. The interesting part was that I didn’t have to pick one AI and stay there. A handoff gave the next chat somewhere to start: what I was studying for, what I’d already tried, and what still needed work. The two chats weren’t talking to each other directly. I could carry the context between them, and each was useful for a different part of the work.</p>
+    <p>That’s what I wanted from Sidekick: one place for the course context so I could switch tools without starting over. I could get help interpreting a table, then come back later and ask what I should practice next. I got a glimpse of that with saved handoffs. I didn’t build the complete dashboard and tutor that would make it feel like one experience.</p>
+    <h2>Why I paused it</h2>
+    <p>I wanted the dashboard to pull in everything, but I didn’t control the portals I needed. Each one brought its own permissions, privacy questions, and ways for a connection to break. OAuth can let someone approve specific access without sharing a password, but that permission doesn’t carry over to other portals or tell me how to protect student data after I receive it. Getting the prototype to work for my own classes didn’t establish that I could make those connections reliable or handle other students’ data responsibly.</p>
+    <h2>What I’m taking forward</h2>
+    <p>The handoff was already useful without connecting every portal. I wish I’d started there and asked whether it solved enough of the problem by itself. Next time I want to start with one thing the product can do on its own. If it really needs outside data, I’ll start with one connection and be clear about what it needs and why.</p>
+    <div class="article-end"><p><a href="projects.html">← All projects</a> · <a href="https://github.com/dakshbreja/sidekick" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja/sidekick">Project repository</a></p><p>Development is paused. This write-up documents the prototype.</p></div>
+  </main>
+  <footer>© 2026 Daksh</footer>
+</body>
+</html>
