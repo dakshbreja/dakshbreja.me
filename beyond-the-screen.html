@@ -11,21 +11,37 @@
   <meta property="og:description" content="AI, interactive thinking, and making room to follow an unfinished idea.">
   <meta property="og:url" content="https://dakshbreja.me/beyond-the-screen.html">
   <link rel="canonical" href="https://dakshbreja.me/beyond-the-screen.html">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="after-hours.svg">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="stylesheet" href="after-hours.css">
+  <script defer src="after-hours.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="name" href="index.html">Daksh</a>
-    <nav aria-label="Main navigation"><a href="index.html">Essays</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav>
-  </header>
-  <main id="main">
-    <article class="article">
-      <h1>Beyond the Screen</h1>
-      <time class="article-date" datetime="2026-10">October 2026</time>
-      <p>When I picture the future I want with AI, I keep coming back to Tony Stark working with JARVIS. He can pull an idea into the space around him, move it, examine it, ask a question, and see something change. What gets me is the continuity between what he’s thinking and what he can do with the thought. I want to understand what it would feel like to work that naturally.</p>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+<symbol id="word" viewBox="0 0 205 62">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(2,3) rotate(-5 100 30)">
+<path stroke-width="2.15" d="M10 28Q26 13 36 10C49 8 39 38 6 41C-6 42 18 13 40 8M26 14Q18 28 15 38M47 25C42 23 34 32 36 34Q38 36 47 25Q40 40 54 27Q71 9 66 6C63 5 52 27 51 35L60 26Q61 30 54 31Q58 38 69 27Q76 20 76 24C76 25 66 28 70 32C74 38 90 11 90 5C88-2 75 33 76 35Q86 22 85 27Q80 38 104 26"/>
+<path stroke-width="2.3" d="M114 16C112 21 99 38 100 42M91 24C103 14 128 5 128 14C128 20 111 26 107 26C123 23 137 31 110 39Q91 44 96 40C97 39 103 37 106 36M123 36Q134 22 129 27Q127 30 137 26M133 32Q143 26 140 25C137 23 127 39 145 30Q149 28 153 23Q148 38 139 48C131 56 129 46 152 34L166 26Q162 22 155 32C152 39 164 29 167 25Q161 39 181 30Q186 29 192 27"/>
+<path stroke-width="2.85" d="M157 17l1.8-2"/>
+<path stroke-width="1.55" d="M39 46C65 41 102 42 127 42M148 42Q170 42 198 40"/>
+</g></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4.4 6 4 2 4.3v14c4-.4 7 0 10 1.7 3-1.7 6-2.1 10-1.7v-14C18 4 15 4.4 12 6Zm0 0v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="tile" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="mark" viewBox="0 0 25 24"><path d="M4 4h17M4 8h17M4 12h17v10l-8.5-5L4 22z" stroke-width="2"/></symbol>
+</defs></svg>
+<div id="surface" tabindex="-1">
+<a href="#pagebody" class="skip">Skip to content</a><div id="reader"><div class="topline"></div>
+<div class="readingbar wrap"><a class="leave" href="/#essays"><svg class="ico"><use href="#prev"/></svg>Back</a>
+<a href="/" class="signature" aria-label="Daksh Breja, home"><svg><use href="#word"/></svg></a>
+<div class="text-controls"><button class="sound reader-sound" aria-label="Soundtrack" data-sound aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button><button aria-label="Decrease type size" class="size" id="minus">A−</button><button aria-label="Increase type size" class="size" id="plus">A+</button><a class="circle" href="/#essays" id="exit" aria-label="Close reading view"><svg class="ico"><use href="#close"/></svg></a></div></div>
+<main id="pagebody"><article><div class="cover"><div class="poster lab" aria-hidden="true"></div><div class="coverinner"><div class="tag">Technology</div><h1 id="read-title">Beyond the Screen</h1><div class="meta"><span>October 2026</span><span>5 min read</span></div></div></div>
+<div class="story-text">
+<p>When I picture the future I want with AI, I keep coming back to Tony Stark working with JARVIS. He can pull an idea into the space around him, move it, examine it, ask a question, and see something change. What gets me is the continuity between what he’s thinking and what he can do with the thought. I want to understand what it would feel like to work that naturally.</p>
       <p>Right now, I still spend a lot of time translating. I have something in my head, and I have to turn it into words precise enough for a computer to produce a useful version. Then I look at the result and realize it missed something. Sometimes I explained it badly. Sometimes I didn’t really understand my own idea until I saw what came back.</p>
       <p>That second possibility interests me as much as the first. If seeing a rough version can help me understand what I’m trying to say, what could happen if I had more ways to interact with it?</p>
       <p>I feel like there are ideas I could understand much better if I could move through them. Show me the relationships. Let me change one part and see what happens elsewhere. Let me compare possibilities side by side, pause a simulation, or turn an abstract explanation into something I can examine from different angles. I want to be able to say, “Hold on, what if we change this?” and stay inside the thought while we explore it.</p>
@@ -41,12 +57,19 @@
       <p>I’d want room for those encounters, and I’d want the attention we gain to become something we actually value. We could spend more attention on people, on learning, or on problems we currently don’t have the capacity to engage with. We could fill it with more tasks. We could also become more passive and let the system’s activity become a reason to stop caring about what happens. I don’t want solving more problems to somehow make us less interested in one another.</p>
       <p>I’m still figuring out which burdens I’d want AI to take on and where I’d want it to help me participate more fully. There are moments where operating the tools takes attention away from the thing I care about, and moments where working through something is part of why I care about it. A better interface might help with both, giving me more room to choose how involved I want to be.</p>
       <p>I don’t know what form that will take or how far it can go. But I keep wondering how much of our thinking is shaped by the tools we’ve learned to express it through. If those tools gave us more ways to explore an unfinished idea, perhaps we’d discover possibilities we couldn’t reach by trying to explain everything upfront. That’s the future I keep wanting to get closer to: being able to follow a thought while it’s still becoming clear.</p>
-    </article>
-    <div class="article-end">
-      <p><a href="index.html">All essays</a></p>
-      <p>Read next: <a href="the-missing-instinct.html">The Missing Instinct</a></p>
-    </div>
-  </main>
-  <footer>© 2026 Daksh</footer>
+</div></article>
+<a class="upnext" href="the-missing-instinct.html"><span class="tag">Read next</span><h3>The Missing Instinct</h3></a></main></div>
+</div>
+<dialog id="creditsbox" aria-labelledby="credits-title">
+<form method="dialog"><button class="circle" aria-label="Close credits"><svg class="ico"><use href="#close"/></svg></button></form>
+<h2 id="credits-title">After Hours</h2><p>Essays and projects by Daksh Breja.</p>
+<p>The film stills are AI illustrations. The people and scenes are fictional.</p>
+<p><em>Way In</em> is an original instrumental at 122 BPM. The two clips use the same groove to illustrate a timing choice from the DJ experiment.</p>
+<p>Set in Instrument Serif and DM Sans.</p></dialog>
+<div id="notice" role="status"></div>
+<button class="music-stop" id="stop" hidden aria-label="Pause Way In"><span class="pause-symbol"></span><span>Way In</span></button>
+<audio id="track" preload="none" loop src="way-in.mp3"></audio>
+<audio id="early" preload="none" src="assets/earlier.mp3"></audio>
+<audio id="late" preload="none" src="assets/later.mp3"></audio>
 </body>
 </html>

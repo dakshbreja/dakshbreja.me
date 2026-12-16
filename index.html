@@ -3,65 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Essays — Daksh</title>
+  <title>Daksh Breja — Essays and Projects</title>
   <meta name="description" content="Personal essays and journal entries by Daksh on life, AI, philosophy, and whatever else I keep thinking about.">
   <meta name="author" content="Daksh">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Essays — Daksh">
+  <meta property="og:title" content="Daksh Breja — Essays and Projects">
   <meta property="og:description" content="Personal essays and journal entries by Daksh on life, AI, philosophy, and whatever else I keep thinking about.">
   <meta property="og:url" content="https://dakshbreja.me/">
   <link rel="canonical" href="https://dakshbreja.me/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="after-hours.svg">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="stylesheet" href="after-hours.css">
+  <script defer src="after-hours.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="name" href="index.html">Daksh</a>
-    <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Essays</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav>
-  </header>
-  <main id="main">
-    <h1>Essays</h1>
-    <p class="intro">My thoughts about the world. Life, AI, philosophy, and whatever else I keep thinking about. Some entries are worked through; others are me trying to figure something out.</p>
-    <ul class="essay-list">
-      <li>
-        <a href="the-feeling-that-nothing-is-felt.html">The Feeling That Nothing Is Felt</a>
-        <time datetime="2026-12">December 2026</time>
-        <p class="description">Attention, privacy, and making room to understand a thought before moving to the next one.</p>
-      </li>
-      <li>
-        <a href="the-missing-instinct.html">The Missing Instinct</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">Experience, judgment, and the possibility of useful AI initiative.</p>
-      </li>
-      <li>
-        <a href="beyond-the-screen.html">Beyond the Screen</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">AI, interactive thinking, and making room to follow an unfinished idea.</p>
-      </li>
-      <li>
-        <a href="what-is-worth-building.html">What Is Worth Building</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">When making things becomes easier, choosing what to make matters more.</p>
-      </li>
-      <li>
-        <a href="learning-beyond-the-answer.html">Learning Beyond the Answer</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">AI, college, and the difference between producing an answer and understanding it.</p>
-      </li>
-      <li>
-        <a href="choosing-a-life.html">Choosing a Life Before It Chooses You</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">Work, graduate school, and making room for the life I want to choose.</p>
-      </li>
-      <li>
-        <a href="letting-our-guard-down.html">Letting Our Guard Down</a>
-        <time datetime="2026-10">October 2026</time>
-        <p class="description">Openness, trust, and learning to give one another room.</p>
-      </li>
-    </ul>
-  </main>
-  <footer>© 2026 Daksh</footer>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+<symbol id="word" viewBox="0 0 205 62">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(2,3) rotate(-5 100 30)">
+<path stroke-width="2.15" d="M10 28Q26 13 36 10C49 8 39 38 6 41C-6 42 18 13 40 8M26 14Q18 28 15 38M47 25C42 23 34 32 36 34Q38 36 47 25Q40 40 54 27Q71 9 66 6C63 5 52 27 51 35L60 26Q61 30 54 31Q58 38 69 27Q76 20 76 24C76 25 66 28 70 32C74 38 90 11 90 5C88-2 75 33 76 35Q86 22 85 27Q80 38 104 26"/>
+<path stroke-width="2.3" d="M114 16C112 21 99 38 100 42M91 24C103 14 128 5 128 14C128 20 111 26 107 26C123 23 137 31 110 39Q91 44 96 40C97 39 103 37 106 36M123 36Q134 22 129 27Q127 30 137 26M133 32Q143 26 140 25C137 23 127 39 145 30Q149 28 153 23Q148 38 139 48C131 56 129 46 152 34L166 26Q162 22 155 32C152 39 164 29 167 25Q161 39 181 30Q186 29 192 27"/>
+<path stroke-width="2.85" d="M157 17l1.8-2"/>
+<path stroke-width="1.55" d="M39 46C65 41 102 42 127 42M148 42Q170 42 198 40"/>
+</g></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4.4 6 4 2 4.3v14c4-.4 7 0 10 1.7 3-1.7 6-2.1 10-1.7v-14C18 4 15 4.4 12 6Zm0 0v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="tile" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="mark" viewBox="0 0 25 24"><path d="M4 4h17M4 8h17M4 12h17v10l-8.5-5L4 22z" stroke-width="2"/></symbol>
+</defs></svg>
+<div id="surface" tabindex="-1">
+<a class="skip" href="#essays">Skip to essays</a><main id="home">
+<section class="hero" aria-label="Featured essays" aria-roledescription="carousel">
+<div id="cinema" aria-hidden="true"><div class="skyline live"></div><div class="lab"></div><div class="drive"></div></div>
+<header class="mast wrap">
+<a href="#home" class="signature" aria-label="Daksh Breja, home"><svg aria-hidden="true"><use href="#word"/></svg></a>
+<nav id="nav" aria-label="Site"><a href="#home" aria-current="page">Home</a><a href="#essays">Essays</a><a href="#projects">Projects</a><a href="#about">About</a></nav>
+<div class="actions"><button class="sound" data-sound aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button>
+<button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+</header>
+<div class="feature wrap">
+<div class="intro" aria-live="polite" aria-atomic="true">
+<div class="eyebrow"><span class="flare" aria-hidden="true"></span>Featured essay <span class="rule"></span> <span id="readLength">4 min read</span></div>
+<h1 id="headline">The Feeling That<br><em>Nothing Is Felt</em></h1>
+<p id="standfirst">On attention, privacy, and what happens when the next thought arrives too soon.</p>
+<a class="cta" id="read" href="the-feeling-that-nothing-is-felt.html"><svg class="ico"><use href="#book"/></svg>Read essay</a>
+</div>
+<div class="controls">
+<div class="progress"><span id="count">01</span><span class="track" aria-hidden="true"><span></span></span><span>03</span></div>
+<button class="circle" id="back" aria-label="Previous feature"><svg class="ico"><use href="#prev"/></svg></button><button class="circle" id="forward" aria-label="Next feature"><svg class="ico"><use href="#next"/></svg></button>
+</div>
+</div>
+</section>
+<div class="wrap below">
+<section id="essays">
+<div class="sectionbar"><h2 id="selection">Selected essays</h2><button class="plain" id="view-all" aria-expanded="false" aria-controls="stories"><span>View all essays</span><svg class="ico"><use href="#list"/></svg></button></div>
+<div class="stories" id="stories"><a class="card" href="the-feeling-that-nothing-is-felt.html"><div class="still" aria-hidden="true"><div class="art poster skyline"></div></div><div><div class="meta"><span class="tag">Attention</span><span>4 min read</span></div><h3>The Feeling That Nothing Is Felt</h3></div><time>December 2026</time></a>
+<a class="card" href="letting-our-guard-down.html"><div class="still" aria-hidden="true"><div class="art poster friends"></div></div><div><div class="meta"><span class="tag">Relationships</span><span>6 min read</span></div><h3>Letting Our Guard Down</h3></div><time>October 2026</time></a>
+<a class="card" href="beyond-the-screen.html"><div class="still" aria-hidden="true"><div class="art poster lab"></div></div><div><div class="meta"><span class="tag">Technology</span><span>5 min read</span></div><h3>Beyond the Screen</h3></div><time>October 2026</time></a>
+<a class="card" href="choosing-a-life.html"><div class="still" aria-hidden="true"><div class="art poster highway"></div></div><div><div class="meta"><span class="tag">Life</span><span>4 min read</span></div><h3>Choosing a Life Before It Chooses You</h3></div><time>October 2026</time></a>
+<a class="card" href="the-missing-instinct.html"><div class="still" aria-hidden="true"><div class="art poster reflection"></div></div><div><div class="meta"><span class="tag">AI</span><span>6 min read</span></div><h3>The Missing Instinct</h3></div><time>October 2026</time></a>
+<a class="card" href="learning-beyond-the-answer.html"><div class="still" aria-hidden="true"><div class="art poster room"></div></div><div><div class="meta"><span class="tag">Learning</span><span>4 min read</span></div><h3>Learning Beyond the Answer</h3></div><time>October 2026</time></a>
+<a class="card" href="what-is-worth-building.html"><div class="still" aria-hidden="true"><div class="art poster diode"></div></div><div><div class="meta"><span class="tag">Ideas</span><span>5 min read</span></div><h3>What Is Worth Building</h3></div><time>October 2026</time></a></div>
+</section>
+<section id="projects">
+<div class="sectionbar"><h2>Projects</h2><a class="plain" target="_blank" rel="noopener noreferrer" href="https://github.com/dakshbreja" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja">GitHub</a></div>
+<div class="builds">
+<article class="build"><div class="still concert" aria-hidden="true"><div class="art deck"></div></div>
+<div><p class="tag">Music experiment</p><h3>Autonomous DJ</h3>
+<p>When I mixed “Goosebumps” into “One Kiss,” I liked it better when I let the first song run eight seconds longer. Could I teach an AI to hear what I was waiting for?</p>
+<button class="inline" id="mix-open" aria-expanded="false" aria-controls="mixer">Compare the timing</button>
+<div id="mixer" hidden>
+<p>Try it on <em>Way In</em>, the instrumental on this page. Listen for the sliding synth line. In B, it comes in four bars later.</p>
+<div class="takes">
+<button class="take" data-take="early" aria-label="Play A, earlier entry"><span class="audition"></span><span>A · Earlier</span><span class="cue first" aria-hidden="true"></span><span class="timer">0:16</span></button>
+<button class="take" data-take="late" aria-label="Play B, later entry"><span class="audition"></span><span>B · Later</span><span class="cue second" aria-hidden="true"></span><span class="timer">0:16</span></button>
+</div>
+<div class="legend"><span aria-hidden="true"></span> Melody enters</div>
+</div></div>
+</article>
+<article class="build"><a class="still" href="school-bridge-community.html" aria-label="Read the Sidekick project"><div class="art study"></div></a>
+<div><p class="tag">Independent prototype · Paused</p><h3><a href="school-bridge-community.html">Sidekick</a></h3>
+<p>What should I study next? Sidekick started with that question. I wanted one dashboard for course materials, assignments, projects, and exams, plus a personal AI tutor that could use that context to make a study plan, build practice around what I was missing, and pick up where we left off without making me explain the class again.</p>
+<a class="inline" href="school-bridge-community.html">Read the story</a></div>
+</article></div>
+</section>
+<section id="about">
+<div><h2>About me</h2><svg class="autograph" aria-label="Daksh Breja"><use href="#word"/></svg></div>
+<div class="bio"><p>I'm Daksh. I study business management, and I'm interested in AI, engineering, and philosophy.</p>
+    <p>I want to make things and understand how they work. I'm also interested in the questions that come before building: what is worth making, what we should learn, and how we decide what to do with our lives.</p>
+    <p>This is a home for my <a href="/#essays">essays and journal entries</a>, alongside the <a href="/#projects">things I’ve built and what I learned</a>. I write about life, AI, philosophy, and whatever else holds my attention. Writing helps me work out what I think, including where I contradict myself or change my mind. I want this site to have room for that, even when an entry has nothing to do with my career.</p>
+    <p>My work sits between business and software: understanding a problem, building a usable system, and checking what it actually does. <a href="school-bridge-community.html">Sidekick</a> was one experiment in that. I’ve put it on hold for now.</p>
+<div class="social"><a href="https://dbreja.substack.com/" target="_blank" rel="noopener noreferrer" data-umami-event="outbound-link-click" data-umami-event-platform="substack" data-umami-event-destination="https://dbreja.substack.com/"><svg class="ico"><use href="#mark"/></svg>Substack</a>
+<a href="https://www.linkedin.com/in/dbreja/" target="_blank" rel="noopener noreferrer" data-umami-event="outbound-link-click" data-umami-event-platform="linkedin" data-umami-event-destination="https://www.linkedin.com/in/dbreja/">LinkedIn</a>
+<a href="https://github.com/dakshbreja" target="_blank" rel="noopener noreferrer" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja">GitHub</a></div></div>
+</section>
+<footer><span>© 2026 Daksh Breja</span><button id="credits">Credits</button><a href="#home">Back to top</a></footer></div></main>
+</div>
+<dialog id="creditsbox" aria-labelledby="credits-title">
+<form method="dialog"><button class="circle" aria-label="Close credits"><svg class="ico"><use href="#close"/></svg></button></form>
+<h2 id="credits-title">After Hours</h2><p>Essays and projects by Daksh Breja.</p>
+<p>The film stills are AI illustrations. The people and scenes are fictional.</p>
+<p><em>Way In</em> is an original instrumental at 122 BPM. The two clips use the same groove to illustrate a timing choice from the DJ experiment.</p>
+<p>Set in Instrument Serif and DM Sans.</p></dialog>
+<div id="notice" role="status"></div>
+<button class="music-stop" id="stop" hidden aria-label="Pause Way In"><span class="pause-symbol"></span><span>Way In</span></button>
+<audio id="track" preload="none" loop src="way-in.mp3"></audio>
+<audio id="early" preload="none" src="assets/earlier.mp3"></audio>
+<audio id="late" preload="none" src="assets/later.mp3"></audio>
 </body>
 </html>

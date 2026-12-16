@@ -10,20 +10,37 @@
   <meta property="og:title" content="Sidekick — Daksh">
   <meta property="og:description" content="A study handoff prototype and what I learned about relying on too many school portals.">
   <link rel="canonical" href="https://dakshbreja.me/school-bridge-community.html">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="after-hours.svg">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="stylesheet" href="after-hours.css">
+  <script defer src="after-hours.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="name" href="index.html">Daksh</a>
-    <nav aria-label="Main navigation"><a href="index.html">Essays</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
-  </header>
-  <main id="main" class="article">
-    <p class="project-status">Independent prototype · Paused</p>
-    <h1>Sidekick</h1>
-    <p class="intro">Sidekick was an experiment in making schoolwork easier to keep track of and study sessions easier to resume.</p>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+<symbol id="word" viewBox="0 0 205 62">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(2,3) rotate(-5 100 30)">
+<path stroke-width="2.15" d="M10 28Q26 13 36 10C49 8 39 38 6 41C-6 42 18 13 40 8M26 14Q18 28 15 38M47 25C42 23 34 32 36 34Q38 36 47 25Q40 40 54 27Q71 9 66 6C63 5 52 27 51 35L60 26Q61 30 54 31Q58 38 69 27Q76 20 76 24C76 25 66 28 70 32C74 38 90 11 90 5C88-2 75 33 76 35Q86 22 85 27Q80 38 104 26"/>
+<path stroke-width="2.3" d="M114 16C112 21 99 38 100 42M91 24C103 14 128 5 128 14C128 20 111 26 107 26C123 23 137 31 110 39Q91 44 96 40C97 39 103 37 106 36M123 36Q134 22 129 27Q127 30 137 26M133 32Q143 26 140 25C137 23 127 39 145 30Q149 28 153 23Q148 38 139 48C131 56 129 46 152 34L166 26Q162 22 155 32C152 39 164 29 167 25Q161 39 181 30Q186 29 192 27"/>
+<path stroke-width="2.85" d="M157 17l1.8-2"/>
+<path stroke-width="1.55" d="M39 46C65 41 102 42 127 42M148 42Q170 42 198 40"/>
+</g></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4.4 6 4 2 4.3v14c4-.4 7 0 10 1.7 3-1.7 6-2.1 10-1.7v-14C18 4 15 4.4 12 6Zm0 0v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="tile" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="mark" viewBox="0 0 25 24"><path d="M4 4h17M4 8h17M4 12h17v10l-8.5-5L4 22z" stroke-width="2"/></symbol>
+</defs></svg>
+<div id="surface" tabindex="-1">
+<a href="#pagebody" class="skip">Skip to content</a><div id="reader"><div class="topline"></div>
+<div class="readingbar wrap"><a class="leave" href="/#projects"><svg class="ico"><use href="#prev"/></svg>Back</a>
+<a href="/" class="signature" aria-label="Daksh Breja, home"><svg><use href="#word"/></svg></a>
+<div class="text-controls"><button class="sound reader-sound" aria-label="Soundtrack" data-sound aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button><button aria-label="Decrease type size" class="size" id="minus">A−</button><button aria-label="Increase type size" class="size" id="plus">A+</button><a class="circle" href="/#projects" id="exit" aria-label="Close reading view"><svg class="ico"><use href="#close"/></svg></a></div></div>
+<main id="pagebody"><article><div class="cover"><div class="poster study" aria-hidden="true"></div><div class="coverinner"><div class="tag">Project</div><h1 id="read-title">Sidekick</h1><div class="meta"><span>Independent prototype · Paused</span><span>2 min read</span></div></div></div>
+<div class="story-text">
+<p class="intro">Sidekick was an experiment in making schoolwork easier to keep track of and study sessions easier to resume.</p>
     <h2>What I built</h2>
     <p>I started with a familiar problem: finding out what was due meant checking several different places. The prototype included separate student workspaces, manual course setup, course-text and calendar imports, and saved study handoffs. In limited tests I could save where I left off and pick it up in another supported chat. The system used Cloudflare Workers and SQLite Durable Objects, with account-scoped records and export and deletion controls.</p>
     <h2>A glimpse of it during finals</h2>
@@ -34,8 +51,19 @@
     <p>I wanted the dashboard to pull in everything, but I didn’t control the portals I needed. Each one brought its own permissions, privacy questions, and ways for a connection to break. OAuth can let someone approve specific access without sharing a password, but that permission doesn’t carry over to other portals or tell me how to protect student data after I receive it. Getting the prototype to work for my own classes didn’t establish that I could make those connections reliable or handle other students’ data responsibly.</p>
     <h2>What I’m taking forward</h2>
     <p>The handoff was already useful without connecting every portal. I wish I’d started there and asked whether it solved enough of the problem by itself. Next time I want to start with one thing the product can do on its own. If it really needs outside data, I’ll start with one connection and be clear about what it needs and why.</p>
-    <div class="article-end"><p><a href="projects.html">← All projects</a> · <a href="https://github.com/dakshbreja/sidekick" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja/sidekick">Project repository</a></p><p>Development is paused. This write-up documents the prototype.</p></div>
-  </main>
-  <footer>© 2026 Daksh</footer>
+<p><a href="https://github.com/dakshbreja/sidekick" target="_blank" rel="noopener noreferrer" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja/sidekick">Project repository</a></p></div></article>
+<a class="upnext" href="learning-beyond-the-answer.html"><span class="tag">Read next</span><h3>Learning Beyond the Answer</h3></a></main></div>
+</div>
+<dialog id="creditsbox" aria-labelledby="credits-title">
+<form method="dialog"><button class="circle" aria-label="Close credits"><svg class="ico"><use href="#close"/></svg></button></form>
+<h2 id="credits-title">After Hours</h2><p>Essays and projects by Daksh Breja.</p>
+<p>The film stills are AI illustrations. The people and scenes are fictional.</p>
+<p><em>Way In</em> is an original instrumental at 122 BPM. The two clips use the same groove to illustrate a timing choice from the DJ experiment.</p>
+<p>Set in Instrument Serif and DM Sans.</p></dialog>
+<div id="notice" role="status"></div>
+<button class="music-stop" id="stop" hidden aria-label="Pause Way In"><span class="pause-symbol"></span><span>Way In</span></button>
+<audio id="track" preload="none" loop src="way-in.mp3"></audio>
+<audio id="early" preload="none" src="assets/earlier.mp3"></audio>
+<audio id="late" preload="none" src="assets/later.mp3"></audio>
 </body>
 </html>

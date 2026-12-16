@@ -11,29 +11,70 @@
   <meta property="og:description" content="A place for the things Daksh builds and what he learns along the way.">
   <meta property="og:url" content="https://dakshbreja.me/projects.html">
   <link rel="canonical" href="https://dakshbreja.me/projects.html">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="after-hours.svg">
+  <meta name="theme-color" content="#090a0c">
+  <link rel="stylesheet" href="after-hours.css">
+  <script defer src="after-hours.js"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="530355c9-e4bc-4c69-b6bb-7db8f8c01f50" data-domains="dakshbreja.me"></script>
+
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="name" href="index.html">Daksh</a>
-    <nav aria-label="Main navigation"><a href="index.html">Essays</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
-  </header>
-  <main id="main">
-    <h1>Projects</h1>
-    <p>A place for the things I build, the problems behind them, and what I learn along the way.</p>
-    <section class="project-entry" aria-labelledby="school-bridge-title">
-      <p class="project-status">Paused · Independent prototype</p>
-      <h2 id="school-bridge-title"><a href="school-bridge-community.html">Sidekick</a></h2>
-      <p>What should I study next? Sidekick started with that question. I wanted one dashboard for course materials, assignments, projects, and exams, plus a personal AI tutor that could use that context to make a study plan, build practice around what I was missing, and pick up where we left off without making me explain the class again.</p>
-      <p class="description">Course dashboard · Personalized tutoring · Study handoffs</p>
-      <p><a href="school-bridge-community.html">Read the project write-up →</a></p>
-    </section>
-    <p>More of my development work lives on <a href="https://github.com/dakshbreja" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja">GitHub</a>. Explore the <a href="https://github.com/dakshbreja/sidekick" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja/sidekick">Sidekick repository</a> for the implementation.</p>
-    <p>Alongside building, I write about <a href="index.html">technology, learning, and choosing what is worth doing</a>.</p>
-  </main>
-  <footer>© 2026 Daksh</footer>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+<symbol id="word" viewBox="0 0 205 62">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(2,3) rotate(-5 100 30)">
+<path stroke-width="2.15" d="M10 28Q26 13 36 10C49 8 39 38 6 41C-6 42 18 13 40 8M26 14Q18 28 15 38M47 25C42 23 34 32 36 34Q38 36 47 25Q40 40 54 27Q71 9 66 6C63 5 52 27 51 35L60 26Q61 30 54 31Q58 38 69 27Q76 20 76 24C76 25 66 28 70 32C74 38 90 11 90 5C88-2 75 33 76 35Q86 22 85 27Q80 38 104 26"/>
+<path stroke-width="2.3" d="M114 16C112 21 99 38 100 42M91 24C103 14 128 5 128 14C128 20 111 26 107 26C123 23 137 31 110 39Q91 44 96 40C97 39 103 37 106 36M123 36Q134 22 129 27Q127 30 137 26M133 32Q143 26 140 25C137 23 127 39 145 30Q149 28 153 23Q148 38 139 48C131 56 129 46 152 34L166 26Q162 22 155 32C152 39 164 29 167 25Q161 39 181 30Q186 29 192 27"/>
+<path stroke-width="2.85" d="M157 17l1.8-2"/>
+<path stroke-width="1.55" d="M39 46C65 41 102 42 127 42M148 42Q170 42 198 40"/>
+</g></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4.4 6 4 2 4.3v14c4-.4 7 0 10 1.7 3-1.7 6-2.1 10-1.7v-14C18 4 15 4.4 12 6Zm0 0v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="tile" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="mark" viewBox="0 0 25 24"><path d="M4 4h17M4 8h17M4 12h17v10l-8.5-5L4 22z" stroke-width="2"/></symbol>
+</defs></svg>
+<div id="surface" tabindex="-1">
+<a class="skip" href="#projects">Skip to content</a><main id="home" class="dedicated"><header class="mast wrap">
+<a href="/#home" class="signature" aria-label="Daksh Breja, home"><svg aria-hidden="true"><use href="#word"/></svg></a>
+<nav id="nav" aria-label="Site"><a href="/#home">Home</a><a href="/#essays">Essays</a><a href="#projects" aria-current="page">Projects</a><a href="/#about">About</a></nav>
+<div class="actions"><button class="sound" data-sound aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button>
+<button class="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+</header>
+<div class="wrap below"><section id="projects">
+<div class="sectionbar"><h1 class="section-title">Projects</h1><a class="plain" target="_blank" rel="noopener noreferrer" href="https://github.com/dakshbreja" data-umami-event="outbound-link-click" data-umami-event-platform="github" data-umami-event-destination="https://github.com/dakshbreja">GitHub</a></div>
+<div class="builds">
+<article class="build"><div class="still concert" aria-hidden="true"><div class="art deck"></div></div>
+<div><p class="tag">Music experiment</p><h3>Autonomous DJ</h3>
+<p>When I mixed “Goosebumps” into “One Kiss,” I liked it better when I let the first song run eight seconds longer. Could I teach an AI to hear what I was waiting for?</p>
+<button class="inline" id="mix-open" aria-expanded="false" aria-controls="mixer">Compare the timing</button>
+<div id="mixer" hidden>
+<p>Try it on <em>Way In</em>, the instrumental on this page. Listen for the sliding synth line. In B, it comes in four bars later.</p>
+<div class="takes">
+<button class="take" data-take="early" aria-label="Play A, earlier entry"><span class="audition"></span><span>A · Earlier</span><span class="cue first" aria-hidden="true"></span><span class="timer">0:16</span></button>
+<button class="take" data-take="late" aria-label="Play B, later entry"><span class="audition"></span><span>B · Later</span><span class="cue second" aria-hidden="true"></span><span class="timer">0:16</span></button>
+</div>
+<div class="legend"><span aria-hidden="true"></span> Melody enters</div>
+</div></div>
+</article>
+<article class="build"><a class="still" href="school-bridge-community.html" aria-label="Read the Sidekick project"><div class="art study"></div></a>
+<div><p class="tag">Independent prototype · Paused</p><h3><a href="school-bridge-community.html">Sidekick</a></h3>
+<p>What should I study next? Sidekick started with that question. I wanted one dashboard for course materials, assignments, projects, and exams, plus a personal AI tutor that could use that context to make a study plan, build practice around what I was missing, and pick up where we left off without making me explain the class again.</p>
+<a class="inline" href="school-bridge-community.html">Read the story</a></div>
+</article></div>
+</section>
+<footer><span>© 2026 Daksh Breja</span><button id="credits">Credits</button><a href="#home">Back to top</a></footer></div></main>
+</div>
+<dialog id="creditsbox" aria-labelledby="credits-title">
+<form method="dialog"><button class="circle" aria-label="Close credits"><svg class="ico"><use href="#close"/></svg></button></form>
+<h2 id="credits-title">After Hours</h2><p>Essays and projects by Daksh Breja.</p>
+<p>The film stills are AI illustrations. The people and scenes are fictional.</p>
+<p><em>Way In</em> is an original instrumental at 122 BPM. The two clips use the same groove to illustrate a timing choice from the DJ experiment.</p>
+<p>Set in Instrument Serif and DM Sans.</p></dialog>
+<div id="notice" role="status"></div>
+<button class="music-stop" id="stop" hidden aria-label="Pause Way In"><span class="pause-symbol"></span><span>Way In</span></button>
+<audio id="track" preload="none" loop src="way-in.mp3"></audio>
+<audio id="early" preload="none" src="assets/earlier.mp3"></audio>
+<audio id="late" preload="none" src="assets/later.mp3"></audio>
 </body>
 </html>
